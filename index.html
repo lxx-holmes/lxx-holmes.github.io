@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Susie Li — GitHub Homepage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #0f172a;
+      --muted: #475569;
+      --accent: #0ea5e9;
+      --card: #f8fafc;
+      --border: #e2e8f0;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    header .avatar {
+      width: 90px; height: 90px; border-radius: 50%;
+      background: var(--card);
+      border: 1px solid var(--border);
+      object-fit: cover;
+    }
+    h1 {
+      font-size: 1.95rem; margin: 0 0 6px; line-height: 1.25;
+    }
+    .subtitle { color: var(--muted); margin: 0; font-weight: 500; }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+    }
+
+    .intro {
+      display: grid;
+      gap: 10px;
+      font-size: 1.03rem;
+      margin: 18px 0 26px;
+    }
+    .intro p { margin: 0; }
+
+    .section-title { font-size: 1.25rem; margin: 30px 0 14px; }
+    .timeline { position: relative; padding-left: 0; margin: 8px 0 0 0; }
+    .timeline::before { content: ""; position: absolute; left: 14px; top: 0; bottom: 0; width: 2px; background: var(--border); }
+    .tl-item { position: relative; display: grid; grid-template-columns: 28px 1fr; column-gap: 16px; margin: 0 0 18px 0; }
+    .tl-item:last-child { margin-bottom: 0; }
+    .tl-dot { grid-column: 1; justify-self: center; align-self: start; width: 14px; height: 14px; border-radius: 50%; background: #fff; border: 3px solid var(--accent); box-shadow: 0 0 0 3px #e0f2fe; }
+    .tl-title { font-weight: 700; margin: 0 0 2px; }
+    .tl-meta { font-size: .93rem; color: var(--muted); margin: 0 0 6px; }
+    .tl-desc { margin: 0; }
+
+    /* Ensure text elements occupy the right column (not the dot/line rail) */
+    .tl-title, .tl-meta, .tl-desc { grid-column: 2; }
+
+    footer { margin-top: 40px; color: var(--muted); font-size: .95rem; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <img src="profile.jpg" alt="Susie Li" class="avatar" />
+      <div>
+        <h1>Hi there, I’m <strong>Susie Xiaoxu Li</strong></h1>
+        <p class="subtitle">AI & Finance • MSc CompSci @ HKU</p>
+      </div>
+    </header>
+
+    <section class="card intro" aria-label="About">
+      <p>Hi there 👋 This is <strong>Susie Xiaoxu Li</strong>.</p>
+      <p>🌱 I’m the founder of <a href="https://snapstock.ai" target="_blank">Snapstock.ai</a>, a startup that uses AI to help people invest in the stock market.</p>
+      <p>🔭 I’m working on a <a href="https://wp2023.cs.hku.hk/msd23003/" target="_blank">dissertation in NLP</a>.</p>
+      <p>💬 I am keen to explore how technology will change the <strong>finance</strong> industry.</p>
+      <p>📈 I am a member of <strong>HKICPA</strong> and <strong>CICPA</strong>; also a <strong>CFA charter holder</strong>. I am a <strong>CUHK</strong> and <strong>PwC</strong> alumna.</p> 
+    </section>
+
+    <section id="work-timeline" aria-label="Work Experience">
+      <h2 class="section-title">Work Experience</h2>
+      <div class="timeline">
+        <article class="tl-item">
+            <div class="tl-dot"></div>
+            <h3 class="tl-title">Co-founder, Snapstock.ai</h3>
+            <p class="tl-meta">2024 — present</p>
+            <p class="tl-desc">Chief AI Engineer and Product Manager.</p>
+          </article>
+
+        <article class="tl-item">
+          <div class="tl-dot"></div>
+          <h3 class="tl-title">Senior Associate, Financial Control, CICC</h3>
+          <p class="tl-meta">2017 — 2024 · Beijing / Hong Kong</p>
+          <p class="tl-desc">Financial systems analyst; digitalization projects; AI/automation for reporting.</p>
+        </article>
+
+        <article class="tl-item">
+            <div class="tl-dot"></div>
+            <h3 class="tl-title">Associate, Assurance, PwC</h3>
+            <p class="tl-meta">2016 — 2017 · Hong Kong</p>
+            <p class="tl-desc">Assurance for Financial Institutions.</p>
+          </article>
+
+      </div>
+    </section>
+
+    <section id="education-timeline" aria-label="Education">
+      <h2 class="section-title">Education</h2>
+      <div class="timeline">
+        <article class="tl-item">
+          <div class="tl-dot"></div>
+          <h3 class="tl-title">MSc in Computer Science — The University of Hong Kong (HKU)</h3>
+          <p class="tl-meta">2022 — 2025 · Hong Kong</p>
+          <p class="tl-desc"><a href="https://wp2023.cs.hku.hk/msd23003/" target="_blank">Dissertation in NLP</a>; research on agentic AI for financial applications.</p>
+        </article>
+
+        <article class="tl-item">
+            <div class="tl-dot"></div>
+            <h3 class="tl-title">BBA in Professional Accounting — The Chinese University of Hong Kong (CUHK)</h3>
+            <p class="tl-meta">2011 — 2016 · Hong Kong</p>
+          </article>
+
+      </div>
+
+
+    </section>
+
+    <footer>
+      <p>© <span id="year"></span> Susie Li. </p>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
